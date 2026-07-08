@@ -1,0 +1,25 @@
+/app
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 5 items
+
+../tests/test_outputs.py .....                                           [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_report_exists
+PASSED ../tests/test_outputs.py::test_report_nonempty
+PASSED ../tests/test_outputs.py::test_total_request
+PASSED ../tests/test_outputs.py::test_unique_ips
+PASSED ../tests/test_outputs.py::test_top_path
+============================== 5 passed in 0.01s ===============================
+pytest exit code: 0
+writing reward 1
+/app
+total 12
+-rw-r--r-- 1 root root    476 Jun 16 19:47 access.log
+-rw-r--r-- 1  501 dialout  65 Jul  4 14:19 report.json
+-rw-r--r-- 1 root root      2 Jul  4 14:19 reward.txt
+/app/reward.txt
